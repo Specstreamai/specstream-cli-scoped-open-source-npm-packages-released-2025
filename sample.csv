@@ -1,0 +1,51 @@
+name,ecosystem,category,org,year,updated,repo,source
+cortexa-aws-agent-registry,Cargo,API bindings,cortexa,2026,2026-12-03,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,https://crates.io/crates/cortexa-aws-agent-registry
+cortexa-aws-b2bi,Cargo,API bindings,cortexa,2026,2026-12-05,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,https://crates.io/crates/cortexa-aws-b2bi
+cortexa-aws-bedrock,Cargo,API bindings,cortexa,2026,2026-12-05,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,https://crates.io/crates/cortexa-aws-bedrock
+cortexa-aws-budgets,Cargo,API bindings,cortexa,2026,2026-12-05,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,https://crates.io/crates/cortexa-aws-budgets
+cortexa-aws-cloudtrail-data,Cargo,API bindings,cortexa,2026,2026-12-05,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,https://crates.io/crates/cortexa-aws-cloudtrail-data
+cortexai-workflow,Cargo,API bindings,aiconnai,2026,2026-03-21,https://github.com/aiconnai/cortex,https://crates.io/crates/cortexai-workflow
+cortexflow_agent_api,Cargo,Rust Crates,CortexFlow,2025,2026-08-10,https://github.com/CortexFlow/CortexBrain,https://crates.io/crates/cortexflow_agent_api
+cortexkit-avatar-drawn-heads,Cargo,Rust Crates,cortexkit,2026,2026-12-04,https://github.com/cortexkit/avatar,https://crates.io/crates/cortexkit-avatar-drawn-heads
+cortexkit-fed-core,Cargo,Rust Crates,,2026,2026-12-04,,https://crates.io/crates/cortexkit-fed-core
+cortexkit-lease,Cargo,Rust Crates,cortexkit,2026,2026-11-28,https://github.com/cortexkit/commons,https://crates.io/crates/cortexkit-lease
+cortexkit-role-harness,Cargo,Rust Crates,cortexkit,2026,2026-10-01,https://github.com/cortexkit/commons,https://crates.io/crates/cortexkit-role-harness
+cortexkit-role-media-conformance,Cargo,Rust Crates,cortexkit,2026,2026-11-27,https://github.com/cortexkit/commons,https://crates.io/crates/cortexkit-role-media-conformance
+corty-core,Cargo,Rust Crates,liquidos ai,2025,2025-07-03,https://github.com/liquidos-ai/corty,https://crates.io/crates/corty-core
+corund,Cargo,Rust Crates,,2024,2024-08-25,,https://crates.io/crates/corund
+corvid_camera,Cargo,Game development,peasanttide,2026,2026-08-16,https://github.com/peasanttide/corvid,https://crates.io/crates/corvid_camera
+corvid-client,Cargo,Command line utilities,DosangGu,2026,2026-12-05,https://github.com/DosangGu/corvid,https://crates.io/crates/corvid-client
+corvid-db,Cargo,Database implementations,corvid db,2026,2026-09-03,https://github.com/corvid-db/corvid,https://crates.io/crates/corvid-db
+corvid_signal,Cargo,Concurrency,peasanttide,2026,2026-08-15,https://github.com/peasanttide/corvid,https://crates.io/crates/corvid_signal
+cose-c,Cargo,Rust Crates,franziskuskiefer,2017,2018-01-05,https://github.com/franziskuskiefer/cose-c-api,https://crates.io/crates/cose-c
+cosg,Cargo,Rust Crates,,2026,2026-03-09,,https://crates.io/crates/cosg
+cosh-tui,Cargo,Development tools,DiegoZaluski,2026,2026-11-10,https://github.com/DiegoZaluski/co-sh,https://crates.io/crates/cosh-tui
+cosine-fast,Cargo,Algorithms,MukundaKatta,2026,2026-05-16,https://github.com/MukundaKatta/cosine-fast,https://crates.io/crates/cosine-fast
+cosine-lsh,Cargo,Rust Crates,Spirans,2019,2019-07-22,https://github.com/Spirans/rust-lsh,https://crates.io/crates/cosine-lsh
+cosmian_bls12_381,Cargo,Rust Crates,zkcrypto,2021,2021-11-26,https://github.com/zkcrypto/bls12_381,https://crates.io/crates/cosmian_bls12_381
+cosmian_kms_client_utils,Cargo,Security,Cosmian,2025,2026-12-01,https://github.com/Cosmian/kms,https://crates.io/crates/cosmian_kms_client_utils
+cosmian_pkcs11_module,Cargo,Security,Cosmian,2025,2026-12-01,https://github.com/Cosmian/kms,https://crates.io/crates/cosmian_pkcs11_module
+cosmic-ext-nib-spell,Cargo,Rust Crates,Magnetar OS,2026,2026-11-28,https://github.com/Magnetar-OS/cosmic-ext-nib,https://crates.io/crates/cosmic-ext-nib-spell
+cosmic-ext-nib-text,Cargo,Rust Crates,Magnetar OS,2026,2026-11-28,https://github.com/Magnetar-OS/cosmic-ext-nib,https://crates.io/crates/cosmic-ext-nib-text
+cosmic-pim-accounts,Cargo,Authentication,Magnetar OS,2026,2026-11-28,https://github.com/Magnetar-OS/cosmic-pim,https://crates.io/crates/cosmic-pim-accounts
+cosmoflow,Cargo,Rust Crates,echozyr2001,2025,2025-06-26,https://github.com/echozyr2001/CosmoFlow,https://crates.io/crates/cosmoflow
+cosmol_viewer,Cargo,Rust Crates,cosmol studio,2025,2026-12-02,https://github.com/cosmol-studio/COSMol-viewer,https://crates.io/crates/cosmol_viewer
+cosmolkit-alignment,Cargo,Algorithms,cosmol studio,2026,2026-12-02,https://github.com/cosmol-studio/COSMolKit,https://crates.io/crates/cosmolkit-alignment
+cosmolkit-inchi,Cargo,Science,cosmol studio,2026,2026-12-02,https://github.com/cosmol-studio/COSMolKit,https://crates.io/crates/cosmolkit-inchi
+cosmolkit-ringdecomposer,Cargo,Algorithms,cosmol studio,2026,2026-12-02,https://github.com/cosmol-studio/COSMolKit,https://crates.io/crates/cosmolkit-ringdecomposer
+cosmolkit-tautomer,Cargo,Algorithms,cosmol studio,2026,2026-12-02,https://github.com/cosmol-studio/COSMolKit,https://crates.io/crates/cosmolkit-tautomer
+cosmos-llm-virtual-filesystem,Cargo,Data structures,durableprogramming,2026,2026-12-02,https://github.com/durableprogramming/cosmos-llm-rust,https://crates.io/crates/cosmos-llm-virtual-filesystem
+cosmosearch-rerank-local,Cargo,Rust Crates,cosmobuild,2026,2026-11-27,https://github.com/cosmobuild/cosmosearch,https://crates.io/crates/cosmosearch-rerank-local
+cosmwasm-contract-migratable-std,Cargo,Cryptography::Cryptocurrencies,eqoty labs,2023,2023-02-22,https://github.com/eqoty-labs/cosmwasm-contract-migratable-std,https://crates.io/crates/cosmwasm-contract-migratable-std
+cosmwasm-simulate,Cargo,Rust Crates,oraichain,2021,2021-11-03,https://github.com/oraichain/cosmwasm-simulate,https://crates.io/crates/cosmwasm-simulate
+costroid-config,Cargo,Command line utilities,Costroid,2026,2026-06-25,https://github.com/Costroid/costroid,https://crates.io/crates/costroid-config
+costroid-power,Cargo,Finance,Costroid,2026,2026-06-25,https://github.com/Costroid/costroid,https://crates.io/crates/costroid-power
+cosworth,Cargo,Rust Crates,guscost,2018,2019-01-06,https://github.com/guscost/cosworth,https://crates.io/crates/cosworth
+cot_publisher,Cargo,Encoding,martynp,2023,2025-11-04,https://github.com/martynp/cot_publisher,https://crates.io/crates/cot_publisher
+cotis-layout,Cargo,GUI,igna 778,2026,2026-07-11,https://github.com/igna-778/cotis-layout.git,https://crates.io/crates/cotis-layout
+cotp,Cargo,Authentication,replydev,2021,2026-05-03,https://github.com/replydev/cotp,https://crates.io/crates/cotp
+cottak-marti,Cargo,Network programming,Astute Systems,2026,2026-10-18,https://github.com/Astute-Systems/cot-tak,https://crates.io/crates/cottak-marti
+cotton-usb-host-msc,Cargo,Rust Crates,pdh11,2024,2026-06-02,https://github.com/pdh11/cotton,https://crates.io/crates/cotton-usb-host-msc
+couchdb-container,Cargo,Rust Crates,,2019,2019-08-04,,https://crates.io/crates/couchdb-container
+council,Cargo,Network programming,,2023,2023-01-09,,https://crates.io/crates/council
+counsel-macros,Cargo,Development tools::Testing,Randozart,2026,2026-11-13,https://github.com/Randozart/counsel,https://crates.io/crates/counsel-macros
